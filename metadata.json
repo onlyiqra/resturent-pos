@@ -1,0 +1,6 @@
+{
+  "name": "Restaurant Point of Sale",
+  "description": "Enterprise-grade Restaurant POS system featuring live sales dashboards, table merges, split-bill checkouts, recipe stock deductions, active loyalty multipliers, and WhatsApp integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
